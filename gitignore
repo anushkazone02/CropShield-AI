@@ -1,0 +1,32 @@
+# Dataset — too large for GitHub (3GB+)
+dataset/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Virtual environment
+venv/
+env/
+.env/
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+*.ipynb
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Streamlit cache
+.streamlit/
+
+# Model cache (if you save models later)
+*.pkl
+*.joblib
+*.h5
+
+# Zip files
+*.zip

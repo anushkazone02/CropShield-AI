@@ -1,0 +1,7 @@
+streamlit
+opencv-python
+scikit-learn
+scikit-image
+numpy
+matplotlib
+Pillow
